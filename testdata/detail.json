@@ -1,0 +1,982 @@
+{
+  "productId": 129400,
+  "productCard": {
+    "webshopId": 129400,
+    "hqId": 571118,
+    "title": "AH Avocado eetrijp",
+    "salesUnitSize": "2 stuks",
+    "images": [
+      {
+        "width": 800,
+        "height": 800,
+        "url": "https://static.ah.nl/dam/product/AHI_43545239393339323834?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+      },
+      {
+        "width": 400,
+        "height": 400,
+        "url": "https://static.ah.nl/dam/product/AHI_43545239393339323834?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+      },
+      {
+        "width": 200,
+        "height": 200,
+        "url": "https://static.ah.nl/dam/product/AHI_43545239393339323834?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+      },
+      {
+        "width": 48,
+        "height": 48,
+        "url": "https://static.ah.nl/dam/product/AHI_43545239393339323834?revLabel=1&rendition=48x48_GIF&fileType=binary"
+      },
+      {
+        "width": 80,
+        "height": 80,
+        "url": "https://static.ah.nl/dam/product/AHI_43545239393339323834?revLabel=1&rendition=80x80_JPG&fileType=binary"
+      }
+    ],
+    "priceBeforeBonus": 3.19,
+    "orderAvailabilityStatus": "IN_ASSORTMENT",
+    "mainCategory": "Groente, aardappelen",
+    "subCategory": "Avocado",
+    "subCategoryId": 900,
+    "brand": "AH",
+    "shopType": "AH",
+    "availableOnline": true,
+    "isPreviouslyBought": false,
+    "descriptionHighlights": "<p>Avocado is een zachte en romige vrucht. Lekker in een salade of\n\t\t\t\t  op brood. Avocado is het hoofdingredient voor het maken van verse guacamole.</p><p><ul><li>Smaak: De avocado heeft een zacht en romige \t\t\t\t\t\tsmaak.</li><li>Bewaren: In de koelkast.</li></ul></p>",
+    "propertyIcons": [],
+    "properties": {
+      "sp_include_intolerance_geen_melk": [
+        "Geen melk"
+      ],
+      "sp_include_intolerance_geen_kreeftachtigen": [
+        "Geen kreeftachtigen (schaaldieren)"
+      ],
+      "sp_include_intolerance_geen_soja": [
+        "Geen soja"
+      ],
+      "da_sugar_added_or_no_sugar_added": [
+        "Geen toegevoegde suikers"
+      ],
+      "sp_include_intolerance_geen_vis": [
+        "Geen vis"
+      ],
+      "sp_include_dieet_laag_suiker": [
+        "Laag suiker"
+      ],
+      "da_taste": [
+        "Avocado"
+      ],
+      "sp_include_intolerance_geen_lupine": [
+        "Geen lupine"
+      ],
+      "sp_include_intolerance_geen_pindas": [
+        "Geen pinda's"
+      ],
+      "sp_exclude_dieet_laag_vet": [
+        "Laag vet"
+      ],
+      "sp_include_intolerance_geen_mosterd": [
+        "Geen mosterd"
+      ],
+      "da_available_in_store": [
+        "true"
+      ],
+      "sp_include_intolerance_geen_lactose": [
+        "Geen lactose"
+      ],
+      "nutriscore": [
+        "A"
+      ],
+      "sp_include_intolerance_geen_sulfiet": [
+        "Geen sulfiet"
+      ],
+      "da_salted_or_not_salted": [
+        "Ongezouten"
+      ],
+      "da_excluded_assortment": [
+        "false"
+      ],
+      "sp_include_intolerance_geen_sesam": [
+        "Geen sesam"
+      ],
+      "sp_include_dieet_laag_zout": [
+        "Laag zout"
+      ],
+      "da_free_of_sugar": [
+        "Ja"
+      ],
+      "da_store_department": [
+        "Vers"
+      ],
+      "sp_include_intolerance_geen_schelpdieren": [
+        "Geen schelpdieren (schaaldieren)"
+      ],
+      "sp_include_intolerance_geen_eieren": [
+        "Geen eieren"
+      ],
+      "sp_include_intolerance_geen_noten": [
+        "Geen noten"
+      ],
+      "np_vorm": [
+        "heel"
+      ],
+      "sp_include_intolerance_geen_selderij": [
+        "Geen selderij"
+      ],
+      "sp_include_intolerance_geen_gluten": [
+        "Geen gluten"
+      ]
+    },
+    "nix18": false,
+    "isStapelBonus": false,
+    "extraDescriptions": [],
+    "isBonus": false,
+    "descriptionFull": "",
+    "isOrderable": true,
+    "isInfiniteBonus": false,
+    "isSample": false,
+    "isVirtualBundle": false,
+    "isFavorite": false,
+    "minBestBeforeDays": 2,
+    "discountLabels": []
+  },
+  "tradeItem": {
+    "gln": "8722800000012",
+    "gtin": "08710400388142",
+    "additionalTradeItemIdentification": [],
+    "allergenInformation": [
+      {
+        "items": [
+          {
+            "typeCode": {
+              "value": "AC",
+              "label": "Schaaldieren"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "AE",
+              "label": "Eieren"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "AF",
+              "label": "Vis"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "AM",
+              "label": "Melk"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "AP",
+              "label": "Pinda's"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "AS",
+              "label": "Sesamzaad"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "AU",
+              "label": "Sulfieten"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "AW",
+              "label": "Glutenbevattende Granen"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "AY",
+              "label": "Soja"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "BC",
+              "label": "Selderij"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "BM",
+              "label": "Mosterd"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "GB",
+              "label": "Gerst"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "GK",
+              "label": "Khorasan"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "GO",
+              "label": "Haver"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "GS",
+              "label": "Spelt"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "ML",
+              "label": "Lactose"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "NL",
+              "label": "Lupine"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "NR",
+              "label": "Rogge"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "SA",
+              "label": "Amandel"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "SC",
+              "label": "Cashewnoot"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "SH",
+              "label": "Hazelnoot"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "SM",
+              "label": "Macadamianoot"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "SP",
+              "label": "Pecannoot"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "SR",
+              "label": "Paranoot"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "ST",
+              "label": "Pistachenoot"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "SW",
+              "label": "Walnoot"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "UM",
+              "label": "Weekdieren"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          },
+          {
+            "typeCode": {
+              "value": "UW",
+              "label": "Tarwe"
+            },
+            "levelOfContainmentCode": {
+              "value": "FREE_FROM",
+              "label": "Vrij van"
+            }
+          }
+        ]
+      }
+    ],
+    "certificationInformation": [],
+    "consumerInstructions": {
+      "storageInstructions": [
+        "na aankoop bewaren in de koelkast."
+      ],
+      "usageInstructions": [],
+      "bacteriaWarningLogoPoultry": false
+    },
+    "foodAndBeverageIngredientStatement": "Ingrediënten: \nWaarvan toegevoegde suikers 0.00g per 100 gram en waarvan toegevoegd zout 0.00g per 100 gram",
+    "foodAndBeveragePreparationServing": {
+      "preparationServing": [
+        {
+          "instructions": "halveer de avocado, verwijder de pit met een lepel en lepel het vruchtvlees eruit."
+        }
+      ]
+    },
+    "gdsnClassification": {},
+    "healthRelatedInformation": {
+      "compulsoryAdditiveLabelInformation": [],
+      "healthClaimDescription": []
+    },
+    "marketingInformationModule": {},
+    "nutritionalInformation": {
+      "nutrientHeaders": [
+        {
+          "dailyValueIntakeReference": [
+            "Referentie-inname van een gemiddelde volwassene is 8400 kJ / 2000 kcal"
+          ],
+          "nutrientBasisQuantity": {
+            "value": 100.0,
+            "measurementUnitCode": {
+              "value": "g",
+              "label": "Gram"
+            }
+          },
+          "nutrientBasisQuantityDescription": [
+            "1 stuk(s)"
+          ],
+          "nutrientDetail": [
+            {
+              "measurementPrecisionCode": {
+                "value": "APPROXIMATELY",
+                "label": "Ongeveer"
+              },
+              "nutrientSource": [],
+              "nutrientTypeCode": {
+                "value": "ENER-",
+                "label": "Energie"
+              },
+              "quantityContained": [
+                {
+                  "value": 755.0,
+                  "measurementUnitCode": {
+                    "value": "kJ",
+                    "label": "Kilojoule"
+                  }
+                }
+              ]
+            },
+            {
+              "measurementPrecisionCode": {
+                "value": "APPROXIMATELY",
+                "label": "Ongeveer"
+              },
+              "nutrientSource": [],
+              "nutrientTypeCode": {
+                "value": "ENER-",
+                "label": "Energie"
+              },
+              "quantityContained": [
+                {
+                  "value": 183.0,
+                  "measurementUnitCode": {
+                    "value": "kcal",
+                    "label": "Kilocalorie"
+                  }
+                }
+              ]
+            },
+            {
+              "measurementPrecisionCode": {
+                "value": "APPROXIMATELY",
+                "label": "Ongeveer"
+              },
+              "nutrientSource": [],
+              "nutrientTypeCode": {
+                "value": "FAT",
+                "label": "Vet"
+              },
+              "quantityContained": [
+                {
+                  "value": 18.0,
+                  "measurementUnitCode": {
+                    "value": "g",
+                    "label": "Gram"
+                  }
+                }
+              ]
+            },
+            {
+              "measurementPrecisionCode": {
+                "value": "APPROXIMATELY",
+                "label": "Ongeveer"
+              },
+              "nutrientSource": [],
+              "nutrientTypeCode": {
+                "value": "FASAT",
+                "label": "waarvan verzadigd"
+              },
+              "quantityContained": [
+                {
+                  "value": 2.1,
+                  "measurementUnitCode": {
+                    "value": "g",
+                    "label": "Gram"
+                  }
+                }
+              ]
+            },
+            {
+              "measurementPrecisionCode": {
+                "value": "APPROXIMATELY",
+                "label": "Ongeveer"
+              },
+              "nutrientSource": [],
+              "nutrientTypeCode": {
+                "value": "X_FUNS",
+                "label": "waarvan onverzadigd"
+              },
+              "quantityContained": [
+                {
+                  "value": 15.0,
+                  "measurementUnitCode": {
+                    "value": "g",
+                    "label": "Gram"
+                  }
+                }
+              ]
+            },
+            {
+              "measurementPrecisionCode": {
+                "value": "APPROXIMATELY",
+                "label": "Ongeveer"
+              },
+              "nutrientSource": [],
+              "nutrientTypeCode": {
+                "value": "CHOAVL",
+                "label": "Koolhydraten"
+              },
+              "quantityContained": [
+                {
+                  "value": 1.8,
+                  "measurementUnitCode": {
+                    "value": "g",
+                    "label": "Gram"
+                  }
+                }
+              ]
+            },
+            {
+              "measurementPrecisionCode": {
+                "value": "APPROXIMATELY",
+                "label": "Ongeveer"
+              },
+              "nutrientSource": [],
+              "nutrientTypeCode": {
+                "value": "SUGAR-",
+                "label": "waarvan suikers"
+              },
+              "quantityContained": [
+                {
+                  "value": 0.5,
+                  "measurementUnitCode": {
+                    "value": "g",
+                    "label": "Gram"
+                  }
+                }
+              ]
+            },
+            {
+              "measurementPrecisionCode": {
+                "value": "APPROXIMATELY",
+                "label": "Ongeveer"
+              },
+              "nutrientSource": [],
+              "nutrientTypeCode": {
+                "value": "FIBTG",
+                "label": "Voedingsvezel"
+              },
+              "quantityContained": [
+                {
+                  "value": 3.1,
+                  "measurementUnitCode": {
+                    "value": "g",
+                    "label": "Gram"
+                  }
+                }
+              ]
+            },
+            {
+              "measurementPrecisionCode": {
+                "value": "APPROXIMATELY",
+                "label": "Ongeveer"
+              },
+              "nutrientSource": [],
+              "nutrientTypeCode": {
+                "value": "PRO-",
+                "label": "Eiwitten"
+              },
+              "quantityContained": [
+                {
+                  "value": 2.0,
+                  "measurementUnitCode": {
+                    "value": "g",
+                    "label": "Gram"
+                  }
+                }
+              ]
+            },
+            {
+              "measurementPrecisionCode": {
+                "value": "APPROXIMATELY",
+                "label": "Ongeveer"
+              },
+              "nutrientSource": [],
+              "nutrientTypeCode": {
+                "value": "SALTEQ",
+                "label": "Zout"
+              },
+              "quantityContained": [
+                {
+                  "value": 0.03,
+                  "measurementUnitCode": {
+                    "value": "g",
+                    "label": "Gram"
+                  }
+                }
+              ]
+            },
+            {
+              "dailyValueIntakePercent": 22.0,
+              "measurementPrecisionCode": {
+                "value": "APPROXIMATELY",
+                "label": "Ongeveer"
+              },
+              "nutrientSource": [],
+              "nutrientTypeCode": {
+                "value": "VITB6-",
+                "label": "Vitamine B6 / Pyridoxine"
+              },
+              "quantityContained": [
+                {
+                  "value": 0.32,
+                  "measurementUnitCode": {
+                    "value": "mg",
+                    "label": "Milligram"
+                  }
+                }
+              ]
+            },
+            {
+              "dailyValueIntakePercent": 22.0,
+              "measurementPrecisionCode": {
+                "value": "APPROXIMATELY",
+                "label": "Ongeveer"
+              },
+              "nutrientSource": [],
+              "nutrientTypeCode": {
+                "value": "VITE-",
+                "label": "Vitamine E"
+              },
+              "quantityContained": [
+                {
+                  "value": 2.7,
+                  "measurementUnitCode": {
+                    "value": "mg",
+                    "label": "Milligram"
+                  }
+                }
+              ]
+            },
+            {
+              "dailyValueIntakePercent": 28.0,
+              "measurementPrecisionCode": {
+                "value": "APPROXIMATELY",
+                "label": "Ongeveer"
+              },
+              "nutrientSource": [],
+              "nutrientTypeCode": {
+                "value": "VITK",
+                "label": "Vitamine K"
+              },
+              "quantityContained": [
+                {
+                  "value": 21.0,
+                  "measurementUnitCode": {
+                    "value": "µg",
+                    "label": "Microgram"
+                  }
+                }
+              ]
+            },
+            {
+              "dailyValueIntakePercent": 30.0,
+              "measurementPrecisionCode": {
+                "value": "APPROXIMATELY",
+                "label": "Ongeveer"
+              },
+              "nutrientSource": [],
+              "nutrientTypeCode": {
+                "value": "CU",
+                "label": "Koper"
+              },
+              "quantityContained": [
+                {
+                  "value": 0.3,
+                  "measurementUnitCode": {
+                    "value": "mg",
+                    "label": "Milligram"
+                  }
+                }
+              ]
+            },
+            {
+              "dailyValueIntakePercent": 21.0,
+              "measurementPrecisionCode": {
+                "value": "APPROXIMATELY",
+                "label": "Ongeveer"
+              },
+              "nutrientSource": [],
+              "nutrientTypeCode": {
+                "value": "K",
+                "label": "Kalium/Potassium"
+              },
+              "quantityContained": [
+                {
+                  "value": 429.0,
+                  "measurementUnitCode": {
+                    "value": "mg",
+                    "label": "Milligram"
+                  }
+                }
+              ]
+            }
+          ],
+          "preparationStateCode": {
+            "value": "UNPREPARED",
+            "label": "Onbereide"
+          }
+        }
+      ],
+      "nutritionalClaim": []
+    },
+    "packagingMarking": {
+      "localPackagingMarkedLabelAccreditationCodeReference": [
+        {
+          "value": "AH_VEGAN",
+          "label": "Veganistisch"
+        },
+        {
+          "value": "FREE_FROM_GLUTEN",
+          "label": "Glutenvrij"
+        },
+        {
+          "value": "FREE_FROM_LACTOSE",
+          "label": "Lactosevrij"
+        }
+      ],
+      "labelAccreditationCode": []
+    },
+    "placeOfItemActivity": {
+      "placeOfProductActivity": {
+        "productActivityDetails": [],
+        "provenanceStatement": [
+          "Klasse: 1",
+          "#Maand;\tOorsprong",
+          "#Januari;\tChili / Colombia / Marokko / Spanje",
+          "#Februari;\tChili / Colombia / Marokko / Spanje",
+          "#Maart;\tChili / Colombia / Marokko / Spanje",
+          "#April;\tColombia / Peru / Spanje / Zuid-Afrika",
+          "#Mei;\tColombia / Peru / Zuid-Afrika",
+          "#Juni;\tColombia / Peru / Zuid-Afrika",
+          "#Juli;\tColombia / Peru / Zuid-Afrika",
+          "#Augustus;\tColombia / Peru / Zuid-Afrika",
+          "#September;\tColombia / Peru / Zuid-Afrika",
+          "#Oktober;\tChili / Colombia / Zuid-Afrika",
+          "#November;\tChili / Colombia / Zuid-Afrika",
+          "#December;\tChili / Colombia / Zuid-Afrika",
+          "Het land van oorsprong kan door onvoorziene omstandigheden afwijken van deze kalender."
+        ]
+      }
+    },
+    "referencedFileDetailInformation": [],
+    "regulatoryInformation": [],
+    "safetyDataSheetInformation": [
+      {}
+    ],
+    "contactInformation": [
+      {
+        "contactAddress": "Provincialeweg 11, 1506 MA ZAANDAM, Nederland",
+        "contactName": "Verpakt voor: Albert Heijn B.V.",
+        "targetMarketCommunicationChannel": [
+          {
+            "communicationChannel": [
+              {
+                "code": {
+                  "value": "WEBSITE",
+                  "label": "Website"
+                },
+                "value": "ah.nl"
+              },
+              {
+                "code": {
+                  "value": "WEBSITE",
+                  "label": "Website"
+                },
+                "value": "ah.be"
+              }
+            ]
+          }
+        ],
+        "contactTypeCode": {
+          "value": "CXC",
+          "label": "Consumentenondersteuning"
+        }
+      },
+      {
+        "contactAddress": "Provincialeweg 11 1506 MA ZAANDAM Nederland",
+        "contactName": "Albert Heijn B.V.",
+        "targetMarketCommunicationChannel": [
+          {
+            "communicationChannel": [
+              {
+                "code": {
+                  "value": "WEBSITE",
+                  "label": "Website"
+                },
+                "value": "ah.nl/ah.be"
+              }
+            ]
+          }
+        ],
+        "contactTypeCode": {
+          "value": "BZL",
+          "label": "Licentiehouder"
+        }
+      }
+    ],
+    "description": {
+      "regulatedProductName": [
+        "Avocado"
+      ]
+    },
+    "lifespan": {
+      "itemPeriodSafeToUseAfterOpening": []
+    },
+    "measurements": {
+      "netContent": [
+        {
+          "value": 2.0,
+          "measurementUnitCode": {
+            "value": "1N",
+            "label": "Stuks"
+          }
+        }
+      ],
+      "weight": {}
+    }
+  },
+  "properties": {
+    "da_taste": [
+      "Avocado"
+    ],
+    "da_store_department": [
+      "Vers"
+    ],
+    "da_free_of_sugar": [
+      "Ja"
+    ],
+    "da_salted_or_not_salted": [
+      "Ongezouten"
+    ],
+    "da_sugar_added_or_no_sugar_added": [
+      "Geen toegevoegde suikers"
+    ],
+    "nutriscore": [
+      "A"
+    ],
+    "sp_include_dieet_veganistisch": [
+      "Veganistisch"
+    ],
+    "sp_include_dieet_vegetarisch": [
+      "Vegetarisch"
+    ],
+    "sp_include_dieet_laag_suiker": [
+      "Laag suiker"
+    ],
+    "sp_exclude_dieet_laag_vet": [
+      "Laag vet"
+    ],
+    "sp_include_dieet_laag_zout": [
+      "Laag zout"
+    ],
+    "sp_include_intolerance_geen_gluten": [
+      "Geen gluten"
+    ],
+    "sp_include_intolerance_geen_lactose": [
+      "Geen lactose"
+    ],
+    "sp_include_intolerance_geen_selderij": [
+      "Geen selderij"
+    ],
+    "sp_include_intolerance_geen_eieren": [
+      "Geen eieren"
+    ],
+    "sp_include_intolerance_geen_vis": [
+      "Geen vis"
+    ],
+    "sp_include_intolerance_geen_lupine": [
+      "Geen lupine"
+    ],
+    "sp_include_intolerance_geen_melk": [
+      "Geen melk"
+    ],
+    "sp_include_intolerance_geen_mosterd": [
+      "Geen mosterd"
+    ],
+    "sp_include_intolerance_geen_pindas": [
+      "Geen pinda's"
+    ],
+    "sp_include_intolerance_geen_sesam": [
+      "Geen sesam"
+    ],
+    "sp_include_intolerance_geen_soja": [
+      "Geen soja"
+    ],
+    "sp_include_intolerance_geen_sulfiet": [
+      "Geen sulfiet"
+    ],
+    "sp_include_intolerance_geen_noten": [
+      "Geen noten"
+    ],
+    "sp_include_intolerance_geen_kreeftachtigen": [
+      "Geen kreeftachtigen (schaaldieren)"
+    ],
+    "sp_include_intolerance_geen_schelpdieren": [
+      "Geen schelpdieren (schaaldieren)"
+    ]
+  },
+  "disclaimerText": "Bij Albert Heijn doen we er alles aan om te zorgen dat de prijs- en productinformatie van de producten die we verkopen zo accuraat mogelijk is. Echter, omdat producten regelmatig worden verbeterd, kan productinformatie zoals ingrediënten, voedingswaarden, dieet- of allergie-informatie geregeld veranderen. We raden je daarom aan om altijd eerst de verpakking te lezen alvorens het product te nuttigen. Zijn er vragen of opmerkingen dan kan altijd contact opgenomen worden met onze klantenservice."
+}
